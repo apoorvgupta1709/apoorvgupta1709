@@ -64,7 +64,11 @@
 
 <div align="center">
 
-[![Apoorv's GitHub stats](https://github-readme-stats.vercel.app/api?username=apoorvgupta1709&theme=tokyonight&show_icons=true&count_private=true&hide_border=true)](https://github.com/apoorvgupta1709)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=apoorvgupta1709&layout=compact&theme=tokyonight&hide=makefile,html&hide_border=true)](https://github.com/apoorvgupta1709)
+[![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=apoorvgupta1709&theme=tokyonight)](https://github.com/apoorvgupta1709)
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=apoorvgupta1709&theme=tokyonight" alt="GitHub Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=apoorvgupta1709&theme=tokyonight" alt="Top Languages" />
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=apoorvgupta1709&theme=tokyonight&hide_border=true)](https://github.com/apoorvgupta1709)
 
 </div>
